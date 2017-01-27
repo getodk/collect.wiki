@@ -26,7 +26,7 @@ This page describes how to get a copy of the application log off your device so 
 
   1. Make a note of roughly how long it took after you hit enter before this application is logging events as they occur. Hit Control-c to exit the program.
 
-1. Capture the crash and file an issue
+1. Capture the crash and file an issue.
 
   1. Run ODK Collect on your device and try to reproduce the Force Close or crash. Once the crash happens, issue the adb command as before, but redirecting output to a file: `adb logcat > logfile.txt`
 
@@ -34,4 +34,4 @@ This page describes how to get a copy of the application log off your device so 
  
   1. Attach logfile.txt to a [new issue](https://github.com/opendatakit/collect/issues/new) describing the steps you used to produce this problem. If possible, attach the form definition file you were using when the issue occurred.
 
-  1. Please also hit the Report button on the device.
+  1. If you get a crash dialog, please also hit the Report button on the crash dialog.
